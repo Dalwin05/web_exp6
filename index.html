@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cake Shop</title>
+<link rel="stylesheet" href="style.css">
+<script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+</head>
+<body>
+<div class="shop-container">
+<h1>🍰 CAKE SHOP</h1>
+
+<div class="cake-list">
+<div class="cake-item">
+<img src="https://i.ibb.co/Qb4n7MQ/rainbow-cake.jpg" alt="Rainbow Cake">
+<p>Rainbow Cake – Rs. 300</p>
+</div>
+<div class="cake-item">
+<img src="https://i.ibb.co/2nD2pP3/chocolate-cake.jpg" alt="Chocolate Cake">
+<p>Chocolate Cake – Rs. 200</p>
+</div>
+<div class="cake-item">
+<img src="https://i.ibb.co/vZjVhGd/red-velvet.jpg" alt="Red Velvet Cake">
+<p>Red Velvet Cake – Rs. 250</p>
+</div>
+<div class="cake-item">
+<img src="https://i.ibb.co/6Nbcwhz/black-forest.jpg" alt="Black Forest Cake">
+<p>Black Forest Cake – Rs. 350</p>
+</div>
+</div>
+
+<h2>Order Cake</h2>
+<div class="order-form">
+<label>Rainbow Cake (Quantity)</label>
+<input type="number" id="rainbow" min="0" value="0">
+
+<label>Chocolate Cake (Quantity)</label>
+<input type="number" id="choco" min="0" value="0">
+
+<label>Red Velvet Cake (Quantity)</label>
+<input type="number" id="red" min="0" value="0">
+
+<label>Black Forest Cake (Quantity)</label>
+<input type="number" id="black" min="0" value="0">
+
+<button id="placeOrder">Place Order</button>
+</div>
+
+<div id="bill" class="bill">
+<button id="purchase">Purchase Order Bill!!!</button>
+<p id="totalPrice"></p>
+</div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
+
